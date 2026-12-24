@@ -1,0 +1,13 @@
+Origin: panedivitasei
+Label: panedivitasei
+Suite: stable
+Version: 1.0
+Codename: ios
+Architectures: iphoneos-arm64
+Components: main
+Description: panedivitasei
+Date: Thu, 24 Dec 2026 20:59:16 GMT
+SHA256:
+ c9ba54ea50166f77b824fb08c9b3c863b72029d1fde0da08ed057362e7a853af 694 Packages
+ a5a327cab0a88bb785629c520e817c3689cc5d00c9658889ac968f8bc98e5565 414 Packages.gz
+ 26236c97dd728d5854327654d781a60f399a53d34bf7f40026d9e14aeb725b85 480 Packages.xz

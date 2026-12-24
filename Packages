@@ -1,0 +1,17 @@
+Package: com.panedivitasei.simsweep
+Name: SIMSweep
+Description: Choose which SIMs appear in Settings > Cellular.
+Maintainer: panedivitasei
+Author: panedivitasei
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, firmware (>= 18.0)
+Homepage: https://github.com/panedivitasei/SIMSweep
+Depiction: https://panedivitasei.github.io/repo/
+SileoDepiction: https://panedivitasei.github.io/repo/depictions/com.panedivitasei.simsweep.json
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Installed-Size: 360
+Filename: debs/com.panedivitasei.simsweep_1.0.0_iphoneos-arm64.deb
+Size: 12766
+MD5sum: 6a85ce4d9f4db6f1a0919d376326bc43
+SHA256: c179f425d25fd899c76e5cfc21c9e3d48e62e1d23db2613da9e384178a5c5fc0
