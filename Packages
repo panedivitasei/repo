@@ -54,3 +54,41 @@ Filename: debs/com.panedivitasei.simsweep_1.0.1_iphoneos-arm64e.deb
 Size: 25474
 MD5sum: 34fd3a34a6ceced74ba113717912a13e
 SHA256: 024f214da66469ff61c27a488c11a8e36f3dd266eee6a8054eb5285265c2f04f
+
+Package: com.panedivitasei.simsweep
+Name: SIMsweep
+Description: Choose which SIMs appear in Settings > Cellular.
+Maintainer: panedivitasei
+Author: panedivitasei
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, firmware (>= 18.0)
+Homepage: https://github.com/panedivitasei/SIMsweep
+Depiction: https://panedivitasei.github.io/repo/
+SileoDepiction: https://panedivitasei.github.io/repo/depictions/com.panedivitasei.simsweep.json
+Architecture: iphoneos-arm64
+Version: 1.0.2
+Installed-Size: 368
+Icon: https://panedivitasei.github.io/repo/icons/com.panedivitasei.simsweep.png
+Filename: debs/com.panedivitasei.simsweep_1.0.2_iphoneos-arm64.deb
+Size: 25570
+MD5sum: 34e6f51a72a0223eca6f30e499291a4b
+SHA256: f9c6a2465a78d7ec81832e472996b597f63dcc8890ac74e3241defa77ca034ac
+
+Package: com.panedivitasei.simsweep
+Name: SIMsweep
+Description: Choose which SIMs appear in Settings > Cellular.
+Maintainer: panedivitasei
+Author: panedivitasei
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, firmware (>= 18.0)
+Homepage: https://github.com/panedivitasei/SIMsweep
+Depiction: https://panedivitasei.github.io/repo/
+SileoDepiction: https://panedivitasei.github.io/repo/depictions/com.panedivitasei.simsweep.json
+Architecture: iphoneos-arm64e
+Version: 1.0.2
+Installed-Size: 368
+Icon: https://panedivitasei.github.io/repo/icons/com.panedivitasei.simsweep.png
+Filename: debs/com.panedivitasei.simsweep_1.0.2_iphoneos-arm64e.deb
+Size: 25474
+MD5sum: aea2d17163455f3f2fb29e4a01d9a2af
+SHA256: e84bc0f543246e94a07c5cab35e3cb40a1a0724c513f392a43dc93bc44e76c9b

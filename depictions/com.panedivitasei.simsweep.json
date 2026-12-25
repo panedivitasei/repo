@@ -10,7 +10,7 @@
     {
       "class": "DepictionTableTextView",
       "title": "Version",
-      "text": "1.0.1"
+      "text": "1.0.2"
     },
     {
       "class": "DepictionTableTextView",
@@ -30,7 +30,7 @@
     {
       "class": "DepictionTableButtonView",
       "title": "Source code",
-      "action": "https://github.com/panedivitasei/SIMSweep"
+      "action": "https://github.com/panedivitasei/SIMsweep"
     }
   ]
 }
