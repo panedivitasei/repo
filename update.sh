@@ -54,7 +54,7 @@ release = [
     "Suite: stable",
     "Version: 1.0",
     "Codename: ios",
-    "Architectures: iphoneos-arm64",
+    "Architectures: iphoneos-arm64 iphoneos-arm64e",
     "Components: main",
     "Description: panedivitasei",
     f"Date: {formatdate(usegmt=True)}",
