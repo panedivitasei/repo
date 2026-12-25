@@ -11,6 +11,7 @@ SileoDepiction: https://panedivitasei.github.io/repo/depictions/com.panedivitase
 Architecture: iphoneos-arm64
 Version: 1.0.0
 Installed-Size: 360
+Icon: https://panedivitasei.github.io/repo/icons/com.panedivitasei.simsweep.png
 Filename: debs/com.panedivitasei.simsweep_1.0.0_iphoneos-arm64.deb
 Size: 12766
 MD5sum: 6a85ce4d9f4db6f1a0919d376326bc43
@@ -29,6 +30,7 @@ SileoDepiction: https://panedivitasei.github.io/repo/depictions/com.panedivitase
 Architecture: iphoneos-arm64
 Version: 1.0.1
 Installed-Size: 368
+Icon: https://panedivitasei.github.io/repo/icons/com.panedivitasei.simsweep.png
 Filename: debs/com.panedivitasei.simsweep_1.0.1_iphoneos-arm64.deb
 Size: 25542
 MD5sum: e1b784b8d13a0b43a660ed0586dfd7b6
@@ -47,6 +49,7 @@ SileoDepiction: https://panedivitasei.github.io/repo/depictions/com.panedivitase
 Architecture: iphoneos-arm64e
 Version: 1.0.1
 Installed-Size: 368
+Icon: https://panedivitasei.github.io/repo/icons/com.panedivitasei.simsweep.png
 Filename: debs/com.panedivitasei.simsweep_1.0.1_iphoneos-arm64e.deb
 Size: 25474
 MD5sum: 34fd3a34a6ceced74ba113717912a13e

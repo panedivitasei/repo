@@ -6,8 +6,8 @@ Codename: ios
 Architectures: iphoneos-arm64 iphoneos-arm64e
 Components: main
 Description: panedivitasei
-Date: Thu, 24 Dec 2026 23:53:51 GMT
+Date: Fri, 25 Dec 2026 00:06:55 GMT
 SHA256:
- 152975e37cefbd8fe8595a7b2fad0ca7f9e529c0b29580cd5aa2bf4c6d379698 2086 Packages
- 3eb1ecad03708d604725c47b3480869c6c12c802efe8c2e656a3e83acd0b4acc 587 Packages.gz
- f69129402c90106c47dad7ebc8b7589e34629cc121cbfc1a3783f5a7ed70e3de 640 Packages.xz
+ be69a30777152d109af19126a0eede81db4b6f04baabf2f77199c53fed31897a 2326 Packages
+ 54e610678461b85c35722b21c64f171895cd05825d49881ae18490901c3c3b9e 601 Packages.gz
+ 4f152ea0a08ce8bf2b95372bd2411ebc648a72850d742e9193f51841c7b6b32a 652 Packages.xz

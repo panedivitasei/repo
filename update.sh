@@ -6,7 +6,7 @@ PY=python3
 "$PY" -c '' 2>/dev/null || PY=python
 
 "$PY" - <<'PY'
-import gzip, hashlib, io, lzma, pathlib, tarfile
+import gzip, hashlib, io, lzma, pathlib, re, tarfile
 from email.utils import formatdate
 
 def read_control(path):
@@ -29,8 +29,13 @@ def read_control(path):
 entries = []
 for deb in sorted(pathlib.Path("debs").glob("*.deb")):
     data = deb.read_bytes()
+    control = read_control(deb)
+    package = re.search(r"^Package: *(\S+)", control, re.M).group(1)
+    icon = pathlib.Path("icons", f"{package}.png")
+    if icon.exists() and not re.search(r"^Icon:", control, re.M):
+        control += f"\nIcon: https://panedivitasei.github.io/repo/{icon.as_posix()}"
     entries.append("\n".join([
-        read_control(deb),
+        control,
         f"Filename: {deb.as_posix()}",
         f"Size: {len(data)}",
         f"MD5sum: {hashlib.md5(data).hexdigest()}",
